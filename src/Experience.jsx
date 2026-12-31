@@ -6,40 +6,40 @@ const experiences = [
   {
     role: "Full Stack Developer Intern",
     company: "Thundertribes (Lashvae)",
-    period: "May 2026 – Present",
-    type: "Onsite",
+    period: "May 2026 – Oct 2026",
+    type: "Onsite · Bengaluru",
     location: "Bengaluru",
     highlight: true,
-    skills: ["Python", "FastAPI", "DeepSeek", "Qdrant", "Redis", "Next.js", "shadcn/ui", "GDPR/DPDP"],
+    skills: ["Python", "FastAPI", "asyncio", "Redis", "React", "Next.js", "JavaScript", "GDPR/DPDP"],
     points: [
-      "Engineered backend microservices (Python, FastAPI, SQLAlchemy, Redis, Qdrant) for Lashvae AI SaaS, integrating DeepSeek for automated response generation.",
-      "Built transactional email APIs & HTML templates aligned with SPF/DKIM/DMARC; shipped Growth Analytics dashboard with async background AI processing.",
-      "Developed lead-alert pipeline with Redis queue cooldown & deduplication; fixed DM webhooks & built Next.js (shadcn/ui) Leads Pipeline UI.",
-      "Implemented enterprise GDPR/DPDP compliance workflows (consent erasure, breach detection, DPA tracking)."
+      "Built an AI-powered reporting feature end to end: asynchronous job processing (Python, FastAPI, asyncio) with a status-polling API used by a React/Next.js frontend; fixed LLM token-budget exhaustion to cut wasted API usage.",
+      "Designed a Redis-backed email notification pipeline (queue + background worker) with custom HTML templates and email verification for tenant onboarding.",
+      "Built automated customer-lead alerts from live chat data; fixed cooldown and deduplication logic causing missed and duplicate alerts.",
+      "Worked on the JavaScript chat widget (consent handling, bug fixes) and strengthened security with Redis-based authentication and port binding.",
+      "Implemented GDPR/DPDP features: breach-detection alerts, audit logging, consent withdrawal and erasure, and token encryption."
     ]
   },
   {
     role: "Software Developer Intern",
     company: "Navhim Healthcare Tech",
     period: "Nov 2025 – Jan 2026",
-    type: "Remote",
-    location: "Remote",
-    skills: ["Node.js", "Express.js", "MongoDB", "React.js", "REST APIs", "JWT Auth"],
+    type: "",
+    location: "",
+    skills: ["MongoDB", "Express", "React", "Node.js", "REST APIs", "RBAC"],
     points: [
-      "Designed RESTful APIs (Node.js, Express) and MongoDB schemas for patient & appointment management in a healthcare platform.",
-      "Integrated backend endpoints with React interfaces, implementing JWT authentication & CRUD workflows in an Agile team."
+      "Built MERN REST APIs and UI features for patient and appointment management.",
+      "Performed API testing and implemented role-based access control (RBAC) in the backend."
     ]
   },
   {
     role: "Python Full Stack Developer Intern",
     company: "Disha Computer Institute",
-    period: "2024 (2 Months)",
-    type: "Onsite",
+    period: "2024",
+    type: "Indore",
     location: "Indore",
-    skills: ["Python", "Flask", "React.js", "MySQL", "JWT Auth"],
+    skills: ["Python", "Flask", "React", "Tailwind CSS"],
     points: [
-      "Developed Flask REST APIs integrated with ReactJS frontends using MySQL database modeling.",
-      "Implemented secure JWT user authentication and modular backend controllers."
+      "Tech stack: Python, Flask, React, Tailwind CSS."
     ]
   }
 ];
@@ -68,7 +68,7 @@ export default function Experience() {
                   </div>
                   <div className="exp-meta-badge">
                     <span className="exp-period"><Calendar size={13} /> {exp.period}</span>
-                    <span className="exp-type"><MapPin size={13} /> {exp.type}</span>
+                    {exp.type && <span className="exp-type"><MapPin size={13} /> {exp.type}</span>}
                   </div>
                 </div>
 
