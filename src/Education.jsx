@@ -22,17 +22,7 @@ export default function Education() {
                 </p>
                 <div className="education-meta mono">
                   <span><Calendar size={13} /> 2023 – 2025</span>
-                  <span><MapPin size={13} /> Indore, M.P.</span>
-                </div>
-
-                <div className="edu-coursework">
-                  <span className="course-label mono">Key Focus &amp; Coursework:</span>
-                  <div className="course-tags">
-                    <span className="course-tag">Data Structures &amp; Algorithms</span>
-                    <span className="course-tag">Python for Data Science (Pandas, NumPy, Matplotlib)</span>
-                    <span className="course-tag">Database Management Systems</span>
-                    <span className="course-tag">Software Engineering</span>
-                  </div>
+                  <span><MapPin size={13} /> Indore</span>
                 </div>
               </div>
             </div>
@@ -56,16 +46,7 @@ export default function Education() {
                 </p>
                 <div className="education-meta mono">
                   <span><Calendar size={13} /> 2020 – 2023</span>
-                  <span><MapPin size={13} /> Biaora, M.P.</span>
-                </div>
-
-                <div className="edu-coursework">
-                  <span className="course-label mono">Core Subjects:</span>
-                  <div className="course-tags">
-                    <span className="course-tag">Object Oriented Programming</span>
-                    <span className="course-tag">Computer Networks</span>
-                    <span className="course-tag">Web Technologies</span>
-                  </div>
+                  <span><MapPin size={13} /> Biaora</span>
                 </div>
               </div>
             </div>
