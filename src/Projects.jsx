@@ -1,85 +1,81 @@
 import React, { useState } from 'react';
-import { Github, ExternalLink, Sparkles, Bot, Layers, ShieldCheck, BookOpen, Database, X, Eye } from 'lucide-react';
+import { Github, ExternalLink, Sparkles, X, Eye } from 'lucide-react';
 
 const projects = [
   {
-    id: 'rag-qa',
-    name: 'RAG Document Q&A System',
-    category: 'genai',
-    tech: 'Python, FastAPI, Groq LLM, FAISS',
-    description: 'Retrieval-augmented generation (RAG) system answering questions over PDF documents using FAISS vector search and Groq LLM inference.',
-    details: 'Built a high-performance vector search engine with FAISS to chunk and index PDF documents. Integrated Groq LLM for real-time contextual question answering via FastAPI REST endpoints.',
-    github: 'https://github.com/sonam-yadav04',
-    highlight: true,
-    badge: 'GenAI / RAG'
+    id: 'talent-market-scout',
+    name: 'Talent Market Scout',
+    categories: ['agents'],
+    badge: 'LangGraph · Agent',
+    tech: 'Python, LangGraph, LangChain, FastAPI, Groq, Adzuna API',
+    description:
+      'Human-in-the-loop AI agent that turns a hiring request into an evidence-backed talent market brief with salary, skill, and demand insights.',
+    details:
+      'Pauses with LangGraph interrupt() to clarify ambiguous requests, searches and deduplicates Adzuna job postings with automatic query broadening, and computes salary and skill stats in Python.',
+    github: 'https://github.com/sonam-yadav04/talent-market-scout',
+    highlight: true
   },
   {
-    id: 'lashvae-saas',
-    name: 'Multi-Tenant AI SaaS & Growth System',
-    category: 'genai',
-    tech: 'FastAPI, DeepSeek, Qdrant, Redis, Next.js, shadcn/ui',
-    description: 'Production AI chatbot SaaS backend & dashboard with DeepSeek response automation, Redis alert queues, and GDPR compliance flows.',
-    details: 'Architected vector search workflows using Qdrant & DeepSeek LLMs. Built async Growth Analytics reporting, transactional email auth (SPF/DKIM/DMARC), and GDPR erasure pipelines.',
-    github: 'https://github.com/sonam-yadav04',
-    highlight: true,
-    badge: 'Production SaaS'
+    id: 'talkdoc',
+    name: 'TalkDoc',
+    categories: ['rag', 'fullstack'],
+    badge: 'RAG · Full Stack',
+    tech: 'LangChain.js, RAG, React, Express, MongoDB, Groq, Docker',
+    description:
+      'MERN RAG app for chatting with uploaded PDFs using grounded answers and clickable page-number citations.',
+    details:
+      'Masks PII before indexing, defends against prompt injection, manages token-hashed workspaces with MongoDB or memory storage, and runs with Docker Compose.',
+    github: 'https://github.com/sonam-yadav04/TalkDoc',
+    highlight: true
   },
   {
-    id: 'inventory-system',
-    name: 'Microservice Inventory System',
-    category: 'microservices',
-    tech: 'Flask, React, MySQL, Apache Kafka, JWT',
-    description: 'Scalable microservice inventory platform featuring role-based dashboards (Admin/Employee/Customer) and event-driven stock sync via Kafka.',
-    details: 'Decoupled microservices communicate over Kafka topic streams for real-time inventory updates with JWT authentication and MySQL relational data modeling.',
-    github: 'https://github.com/sonam-yadav04/inventory-management-system',
-    highlight: true,
-    badge: 'Microservices'
+    id: 'ai-job-tracker',
+    name: 'AI Job Tracker',
+    categories: ['agents'],
+    badge: 'Tool Calling · Streamlit',
+    tech: 'Python, Streamlit, Groq, httpx, BeautifulSoup, pytest',
+    description:
+      'Scrapes job posting links, extracts company, role, salary, and requirements as JSON, and tracks applications through a Groq tool-calling assistant.',
+    details:
+      'Lets users review extracted job details before saving, checks for duplicate postings, and answers natural-language questions about tracked jobs.',
+    github: 'https://github.com/sonam-yadav04/ai_job_tracker_agent',
+    highlight: true
   },
   {
-    id: 'ai-journal',
-    name: 'AI Journaling System',
-    category: 'genai',
-    tech: 'Node.js, Express, React, Groq API, MongoDB, Prompt Engineering',
-    description: 'LLM-powered journaling app extracting emotion analysis, mood trends, keywords, and automated summaries from user entries.',
-    details: 'Full-stack application utilizing MongoDB document storage and custom prompt engineering to generate real-time emotional insights and entry summaries.',
-    github: 'https://github.com/sonam-yadav04/ai_journal_system',
-    highlight: false,
-    badge: 'GenAI / Full-Stack'
+    id: 'lashvae-dashboard',
+    name: 'Lashvae Admin Dashboard',
+    categories: ['fullstack'],
+    badge: 'Internship Work',
+    tech: 'Python, FastAPI, asyncio, Redis, React, Next.js',
+    description:
+      'Multi-tenant AI SaaS backend and dashboard features including async AI reporting, onboarding email queues, and live-chat lead alerts.',
+    details:
+      'Built status-polling AI report pipelines, Redis-backed alert cooldowns and deduplication, chat widget consent handling, and GDPR/DPDP compliance workflows.',
+    live: 'https://lashvae.com/',
+    liveLabel: 'Live Site',
+    highlight: true
   },
   {
-    id: 'book-finder',
-    name: 'Book Finder App',
-    category: 'frontend',
-    tech: 'React.js, Redux, OpenLibrary API, CSS3',
-    description: 'Real-time book search web app with dynamic filtering across title, author, subject, or ISBN using OpenLibrary API.',
-    details: 'Leverages OpenLibrary API for instant query resolution, Redux for state management, and debounced search calls for optimal user experience.',
-    github: 'https://github.com/sonam-yadav04/BOOKS_FINDER',
-    live: 'https://sonam-yadav04.github.io/BOOKS_FINDER/',
-    highlight: true,
-    badge: 'Live Web App'
-  },
-
-  {
-    id: 'finance-dashboard',
-    name: 'Interactive Finance Dashboard',
-    category: 'frontend',
-    tech: 'JavaScript, React.js, useReducer, useContext, Tailwind CSS',
-    description: 'Financial analytics dashboard with dynamic charts, expense categorization, and custom React state management.',
-    details: 'Built with React state management patterns (useReducer + useContext) and responsive Tailwind CSS layout components.',
-    github: 'https://github.com/sonam-yadav04/finance-dashboard',
-    live: 'https://finance-dashboard-8814ut1oy-sonam-yadav04s-projects.vercel.app/',
-    highlight: false,
-    badge: 'Live Dashboard'
+    id: 'sweety-blood-glucose-tracker',
+    name: 'Sweety – Blood Glucose Tracker',
+    categories: ['fullstack'],
+    badge: 'Full Stack · Health Tech',
+    tech: 'React, Node.js, Express, PostgreSQL, Redis, Docker',
+    description:
+      'Full-stack blood glucose tracker for logging daily meal-slot readings, enforcing clinical range rules, and viewing daily and monthly trend charts.',
+    details:
+      'Uses PostgreSQL transactions with row-level locking, JWT authentication, Redis-cached daily/monthly reports with per-user invalidation, and Recharts visualizations in Docker Compose.',
+    github: 'https://github.com/sonam-yadav04/sweety-blood-glucose-tracker',
+    highlight: false
   }
 ];
-
 
 export default function Projects() {
   const [activeTab, setActiveTab] = useState('all');
   const [selectedProject, setSelectedProject] = useState(null);
 
   const filteredProjects = projects.filter(
-    (p) => activeTab === 'all' || p.category === activeTab
+    (p) => activeTab === 'all' || p.categories.includes(activeTab)
   );
 
   return (
@@ -96,22 +92,22 @@ export default function Projects() {
             All Projects ({projects.length})
           </button>
           <button
-            className={`project-tab ${activeTab === 'genai' ? 'active' : ''}`}
-            onClick={() => setActiveTab('genai')}
+            className={`project-tab ${activeTab === 'agents' ? 'active' : ''}`}
+            onClick={() => setActiveTab('agents')}
           >
-            🤖 GenAI &amp; RAG
+            AI Agents &amp; Tool Calling
           </button>
           <button
-            className={`project-tab ${activeTab === 'microservices' ? 'active' : ''}`}
-            onClick={() => setActiveTab('microservices')}
+            className={`project-tab ${activeTab === 'rag' ? 'active' : ''}`}
+            onClick={() => setActiveTab('rag')}
           >
-            ⚡ Microservices &amp; Full Stack
+            RAG &amp; Document AI
           </button>
           <button
-            className={`project-tab ${activeTab === 'frontend' ? 'active' : ''}`}
-            onClick={() => setActiveTab('frontend')}
+            className={`project-tab ${activeTab === 'fullstack' ? 'active' : ''}`}
+            onClick={() => setActiveTab('fullstack')}
           >
-            ⚛️ Frontend &amp; Web Apps
+            Full Stack &amp; SaaS
           </button>
         </div>
 
@@ -128,14 +124,16 @@ export default function Projects() {
 
               <div className="project-card-footer">
                 <div className="project-links">
-                  <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-link">
-                    <Github size={17} />
-                    <span>Code</span>
-                  </a>
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-link">
+                      <Github size={17} />
+                      <span>Code</span>
+                    </a>
+                  )}
                   {project.live && (
                     <a href={project.live} target="_blank" rel="noopener noreferrer" className="project-link live">
                       <ExternalLink size={16} />
-                      <span>Live Demo</span>
+                      <span>{project.liveLabel || 'Live Demo'}</span>
                     </a>
                   )}
                 </div>
@@ -175,18 +173,20 @@ export default function Projects() {
                   <p>{selectedProject.description}</p>
                 </div>
                 <div className="modal-section">
-                  <h4>Key Architectural Details</h4>
+                  <h4>Details</h4>
                   <p>{selectedProject.details}</p>
                 </div>
                 <div className="modal-actions">
-                  <a
-                    href={selectedProject.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-solid btn-sm"
-                  >
-                    <Github size={16} /> View GitHub Repository
-                  </a>
+                  {selectedProject.github && (
+                    <a
+                      href={selectedProject.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-solid btn-sm"
+                    >
+                      <Github size={16} /> View GitHub Repository
+                    </a>
+                  )}
                   {selectedProject.live && (
                     <a
                       href={selectedProject.live}
@@ -194,7 +194,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="btn-secondary btn-sm"
                     >
-                      <ExternalLink size={16} /> Launch Live Demo
+                      <ExternalLink size={16} /> {selectedProject.liveLabel || 'Launch Live Demo'}
                     </a>
                   )}
                 </div>
