@@ -33,7 +33,7 @@ export default function Contact({ onOpenResume }) {
         </div>
         <h2 className="section-title">Let's Build Something Exceptional</h2>
         <p className="contact-subtitle">
-          I am currently actively interviewing for <strong>Full Stack Developer</strong> and <strong>GenAI Engineer</strong> roles. Whether you have a position open, a project idea, or simply want to connect, my inbox is always open!
+          I am currently open to <strong>Python &amp; Generative AI Developer</strong> and <strong>Full Stack Developer</strong> roles. Whether you have a position open, a project idea, or simply want to connect, my inbox is always open!
         </p>
 
         <div className="contact-cards-container">
@@ -74,8 +74,8 @@ export default function Contact({ onOpenResume }) {
             <div className="contact-card-icon">
               <MapPin size={22} />
             </div>
-            <h4>Target Locations</h4>
-            <p className="mono">Bengaluru | Indore | Hyderabad</p>
+            <h4>Location</h4>
+            <p className="mono">Bengaluru</p>
             <div className="contact-card-actions">
               <span className="location-pill">Open to Remote &amp; Onsite</span>
             </div>
