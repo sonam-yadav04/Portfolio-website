@@ -115,7 +115,7 @@ function Home({ onOpenResume }) {
                 </a>
 
                 <div className="contact-link location-badge">
-                  <MapPin size={18} /><span>Bengaluru</span>
+                  <MapPin size={18} /><span>Indore | Hyderabad | Bengaluru &bull; Onsite &amp; Remote (India)</span>
                 </div>
               </div>
             </div>
