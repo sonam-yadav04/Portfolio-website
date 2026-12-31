@@ -74,10 +74,10 @@ export default function Contact({ onOpenResume }) {
             <div className="contact-card-icon">
               <MapPin size={22} />
             </div>
-            <h4>Location</h4>
-            <p className="mono">Bengaluru</p>
+            <h4>Target Locations</h4>
+            <p className="mono">Indore | Hyderabad | Bengaluru</p>
             <div className="contact-card-actions">
-              <span className="location-pill">Open to Remote &amp; Onsite</span>
+              <span className="location-pill">Open to Onsite &amp; Remote (Anywhere in India)</span>
             </div>
           </div>
         </div>
