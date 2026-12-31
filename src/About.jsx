@@ -99,7 +99,7 @@ function About({ onOpenResume }) {
             <h3>Open for Full-Time Roles</h3>
           </div>
           <p>
-            Seeking <strong>Python / Generative AI Developer</strong> or <strong>Full Stack Developer</strong> roles in <strong>Bengaluru</strong> or <strong>Remote</strong>.
+            Seeking <strong>Python / Generative AI Developer</strong> or <strong>Full Stack Developer</strong> roles — <strong>Onsite (Indore, Hyderabad, Bengaluru)</strong> or <strong>Remote (Anywhere in India)</strong>.
           </p>
         </div>
       </div>
