@@ -61,10 +61,10 @@ function useTypewriter(
 const GREETING_PHRASES = ["Hi, I'm Sonam"];
 const GREETING = "Hi, I'm ";
 const ROLES = [
+  'Python & GenAI Developer',
+  'LangGraph & RAG Builder',
   'Full Stack Developer',
-  'GenAI Engineer',
-  'FastAPI & React Builder',
-  'Problem Solver',
+  'FastAPI & React Engineer',
 ];
 
 
@@ -105,7 +105,7 @@ export function RoleTyper() {
   });
 
   return (
-    <span className="role-typer" aria-label="Full Stack Developer and GenAI Engineer">
+    <span className="role-typer" aria-label="Python and Generative AI Developer">
       <span className="type-name">{text}</span>
       <span className="type-caret small" />
     </span>
