@@ -148,7 +148,7 @@ export default function App() {
         <div className="footer-content">
           <div className="footer-brand">
             <h3>Sonam Yadav</h3>
-            <p>Full Stack Developer specializing in Python, FastAPI, React, Node.js &amp; GenAI solutions.</p>
+            <p>Python &amp; Generative AI Developer specializing in FastAPI, LangChain, LangGraph, RAG, React/Next.js &amp; MongoDB.</p>
           </div>
           <div className="footer-links">
             <a href="https://github.com/sonam-yadav04" target="_blank" rel="noopener noreferrer">
@@ -185,7 +185,7 @@ export default function App() {
                 <FileText size={20} className="modal-icon" />
                 <div>
                   <h3>Sonam Yadav - Resume</h3>
-                  <p className="mono">Full Stack Developer | Python · FastAPI · React · GenAI</p>
+                  <p className="mono">Python &amp; Generative AI Developer | FastAPI · LangChain · LangGraph · RAG · React/Next.js</p>
                 </div>
               </div>
               <button className="modal-close" onClick={() => setShowResumeModal(false)}>
