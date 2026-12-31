@@ -50,10 +50,10 @@ function Home({ onOpenResume }) {
             <div className="hero-intro-col">
               <div className="status-badge">
                 <span className="status-dot"></span>
-                <span>Open to Full Stack &amp; GenAI Developer Roles</span>
+                <span>Open to Python, Full Stack &amp; GenAI Roles</span>
               </div>
 
-              <p className="section-eyebrow mono"><Sparkles size={14} /> full stack &amp; genai developer</p>
+              <p className="section-eyebrow mono"><Sparkles size={14} /> python &amp; generative ai developer</p>
 
               <HeroGreeting />
               <h2 className="hero-subtitle">
@@ -61,7 +61,7 @@ function Home({ onOpenResume }) {
               </h2>
 
               <p className="hero-description">
-                Full Stack &amp; GenAI Developer specializing in <strong>Python (FastAPI, Flask)</strong>, <strong>React / Next.js</strong>, and <strong>Node.js</strong>. Experienced in building production multi-tenant AI SaaS platforms, RAG document pipelines, vector databases (Qdrant, FAISS), and event-driven microservices. <strong>M.Sc. Computer Science graduate</strong>.
+                M.Sc. Computer Science graduate (2025) with internship experience in <strong>Python</strong>, <strong>FastAPI</strong>, and LLM integration on a multi-tenant AI SaaS platform. Builds Generative AI applications with <strong>LangChain</strong>, <strong>LangGraph</strong>, <strong>RAG</strong>, and tool-calling agents, backed by REST APIs, <strong>MongoDB</strong>, and <strong>React/Next.js</strong> frontends.
               </p>
 
               <div className="cta-row">
@@ -115,7 +115,7 @@ function Home({ onOpenResume }) {
                 </a>
 
                 <div className="contact-link location-badge">
-                  <MapPin size={18} /><span>Bengaluru | Indore | Hyderabad</span>
+                  <MapPin size={18} /><span>Bengaluru</span>
                 </div>
               </div>
             </div>
@@ -171,7 +171,7 @@ function Home({ onOpenResume }) {
                   {/* Floating Pill Badge */}
                   <div className="hero-profile-pill">
                     <span className="pill-dot"></span>
-                    <span>M.Sc. CS &bull; GenAI Engineer</span>
+                    <span>M.Sc. CS &bull; Python &amp; GenAI</span>
                   </div>
                 </div>
               </div>
@@ -180,24 +180,24 @@ function Home({ onOpenResume }) {
 
           <div className="stats-grid">
             <div className="stat-card">
-              <div className="stat-number">3+</div>
-              <div className="stat-label">Production Internships</div>
-              <div className="stat-detail">AI SaaS, Healthcare Tech &amp; Full Stack</div>
+              <div className="stat-number">3</div>
+              <div className="stat-label">Software Internships</div>
+              <div className="stat-detail">Thundertribes (Lashvae), Navhim &amp; Disha</div>
             </div>
             <div className="stat-card">
-              <div className="stat-number">5+</div>
-              <div className="stat-label">Full Stack &amp; AI Projects</div>
-              <div className="stat-detail">RAG Pipelines, Microservices &amp; Vector DB</div>
+              <div className="stat-number">5</div>
+              <div className="stat-label">Featured Projects</div>
+              <div className="stat-detail">LangGraph, RAG, Tool Calling &amp; Full Stack</div>
             </div>
             <div className="stat-card">
               <div className="stat-number">7.48</div>
               <div className="stat-label">M.Sc. Computer Science</div>
-              <div className="stat-detail">Holkar Science College, Indore</div>
+              <div className="stat-detail">Holkar Science College (DAVV), Indore</div>
             </div>
             <div className="stat-card">
               <div className="stat-number">GenAI</div>
-              <div className="stat-label">LLM &amp; Vector Search</div>
-              <div className="stat-detail">DeepSeek, Groq, Qdrant, FAISS</div>
+              <div className="stat-label">Agents &amp; Full Stack</div>
+              <div className="stat-detail">LangGraph, LangChain, React, MongoDB</div>
             </div>
           </div>
 
