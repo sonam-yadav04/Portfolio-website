@@ -21,14 +21,14 @@ function About({ onOpenResume }) {
         <div className="about-grid">
           <div className="about-text-column">
             <p className="about-lead">
-              <strong>Full Stack &amp; GenAI Engineer</strong> with an <strong>M.Sc. in Computer Science</strong> (CGPA 7.48) and hands-on experience developing production AI SaaS products.
+              <strong>Python &amp; Generative AI Developer</strong> with an <strong>M.Sc. in Computer Science</strong> (2025, CGPA 7.48) and internship experience building FastAPI backends, LLM integrations, and React/Next.js frontends.
             </p>
 
             <ul className="ats-highlights-list">
-              <li><strong>AI &amp; RAG Systems:</strong> Integrated DeepSeek LLMs, Qdrant vector databases, and FAISS similarity search for automated SaaS chatbot &amp; Q&amp;A engines.</li>
-              <li><strong>Backend &amp; Microservices:</strong> Built high-throughput REST APIs using FastAPI, Flask, Node.js/Express, Redis queues, and event streams.</li>
-              <li><strong>Modern Frontend:</strong> Designed responsive admin dashboards and user interfaces using React, Next.js, Redux,.</li>
-              <li><strong>Enterprise Security:</strong> Implemented GDPR/DPDP consent flows, breach detection services, and SMTP email .</li>
+              <li><strong>Agentic AI &amp; LangGraph:</strong> Built human-in-the-loop LangGraph workflows (<em>Talent Market Scout</em>) and Groq tool-calling assistants (<em>AI Job Tracker</em>) with structured JSON outputs.</li>
+              <li><strong>RAG &amp; Document Security:</strong> Engineered <em>TalkDoc</em> using LangChain.js, Groq, Express, and MongoDB with page-number citations, PII redaction, and prompt-injection defences.</li>
+              <li><strong>Backend &amp; Async Systems:</strong> Delivered FastAPI (<code>asyncio</code>) AI reporting pipelines, Redis email/alert queues, and MERN/PostgreSQL REST APIs with JWT authentication and RBAC.</li>
+              <li><strong>Frontend &amp; Compliance:</strong> Built React and Next.js interfaces, JavaScript chat widget consent handling, and GDPR/DPDP workflows (breach alerts, audit logging, consent erasure, token encryption).</li>
             </ul>
 
             <div className="about-resume-box">
@@ -36,7 +36,7 @@ function About({ onOpenResume }) {
                 <FileText size={24} className="resume-icon" />
                 <div>
                   <h4>Sonam Yadav — Resume</h4>
-                  <p>M.Sc. CS &middot; Full Stack &amp; GenAI Developer</p>
+                  <p>M.Sc. CS &middot; Python &amp; Generative AI Developer</p>
                 </div>
               </div>
               <div className="resume-box-actions">
@@ -56,8 +56,8 @@ function About({ onOpenResume }) {
                 <Bot size={24} />
               </div>
               <div>
-                <h3>GenAI &amp; Vector Databases</h3>
-                <p>RAG pipelines, LLM prompt engineering, FAISS, and Qdrant vector search integration.</p>
+                <h3>GenAI, LangGraph &amp; RAG</h3>
+                <p>LangChain, LangGraph, RAG, tool calling, ChromaDB, Groq, DeepSeek, OpenAI &amp; Anthropic.</p>
               </div>
             </div>
 
@@ -66,8 +66,8 @@ function About({ onOpenResume }) {
                 <Cpu size={24} />
               </div>
               <div>
-                <h3>Backend Architecture</h3>
-                <p>FastAPI, Flask, Node.js, RESTful APIs, Redis queues, Kafka, SQLAlchemy, MySQL &amp; MongoDB.</p>
+                <h3>Backend &amp; APIs</h3>
+                <p>Python, FastAPI, Flask, Node.js, Express, SQLAlchemy, asyncio, REST APIs, JWT Auth &amp; RBAC.</p>
               </div>
             </div>
 
@@ -77,7 +77,7 @@ function About({ onOpenResume }) {
               </div>
               <div>
                 <h3>Frontend Development</h3>
-                <p>React.js, Next.js, Redux, shadcn/ui, Tailwind CSS, and responsive UI design.</p>
+                <p>React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS &amp; responsive design.</p>
               </div>
             </div>
 
@@ -86,8 +86,8 @@ function About({ onOpenResume }) {
                 <ShieldCheck size={24} />
               </div>
               <div>
-                <h3>Security &amp; Compliance</h3>
-                <p>GDPR/DPDP erasure flows, breach detection, DPA compliance, and email security.</p>
+                <h3>Data, Infra &amp; Compliance</h3>
+                <p>MongoDB, MySQL, PostgreSQL, Redis, Docker, pytest, GDPR/DPDP audit logging &amp; token encryption.</p>
               </div>
             </div>
           </div>
@@ -99,7 +99,7 @@ function About({ onOpenResume }) {
             <h3>Open for Full-Time Roles</h3>
           </div>
           <p>
-            Seeking <strong>Full Stack Developer</strong> or <strong>GenAI Engineer</strong> roles in <strong>Bengaluru | Indore | Hyderabad | Remote</strong>.
+            Seeking <strong>Python / Generative AI Developer</strong> or <strong>Full Stack Developer</strong> roles in <strong>Bengaluru</strong> or <strong>Remote</strong>.
           </p>
         </div>
       </div>
